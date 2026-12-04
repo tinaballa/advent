@@ -205,6 +205,12 @@ const pdfs = {
 16: '../recipes_ODAE/16_Chubby-Hubby-Popcorn.pdf',
 17: '../recipes_ODAE/17_Eggplant-and-Tomato-Dip.pdf',
 18: '../recipes_ODAE/18_Rolo-Pretzel-Turtles.pdf',
+19: '../recipes_ODAE/19_Christmas-Salad.pdf',
+20: '../recipes_ODAE/20_Alfajores-de-Maicena-Argentine-Dulce-de-Leche-Cookies.pdf',
+21: '../recipes_ODAE/21_Lambes-Lane-Gingerbread-Cookies-from-Sallys-Baking-Addiction.pdf',
+22: '../recipes_ODAE/22_Sticky-Toffee-Pudding.pdf',
+23: '../recipes_ODAE/23_Mousse-Au-Chocolat.pdf',
+24: '../recipes_ODAE/24_Yorkshire-Parkin.pdf'
   }
 };
 
